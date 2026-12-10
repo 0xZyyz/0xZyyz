@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Zyyz
 
-🔎 Cybersecurity consultant at **VamiSec**, working on **digital forensics**, **incident response** and **reverse engineering**.  
+🔎 SOC Analyst at **VamiSec**, working on **digital forensics**, **incident response** and **reverse engineering**.  
 🚩 I play **CTFs** with FL1TZ and write forensics challenges for Securinets and other events.  
 🎓 Network & Telecommunications engineering student at **INSAT**, Tunis.
 
